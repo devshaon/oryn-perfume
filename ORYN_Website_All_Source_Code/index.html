@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#30211b">
+<meta name="description" content="ORYN — Scent Your Signature. Discover your signature fragrance.">
+<title>ORYN — Scent Your Signature</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement">SIGNATURE SCENTS, EVERY DAY — <span>সারা বাংলাদেশে ডেলিভারি</span> ✦</div>
+<header class="navbar">
+ <div class="wrap navinner">
+  <a href="#" class="brand" aria-label="ORYN home"><span class="brandmark">O.</span><span><span class="brandname">ORYN</span><small>SCENT YOUR SIGNATURE</small></span></a>
+  <nav class="navlinks"><a href="#collection">Shop All</a><a href="#categories">ক্যাটাগরি</a><a href="#offers">Offers</a><a href="#story">Our Story</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
+  <div class="navactions">
+   <button class="iconbtn" aria-label="Search" title="Search fragrances" onclick="document.getElementById('searchInput').focus();document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg></button>
+   <button class="iconbtn" aria-label="Account" title="My account" onclick="openAccount()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 20c.6-4 3-6 7.5-6s6.9 2 7.5 6"></path></svg></button>
+   <button class="iconbtn wishlistNav" aria-label="Wishlist" title="My wishlist" onclick="openWishlist()">♡<span class="cartcount" id="wishlistCount">0</span></button>
+   <button class="iconbtn" aria-label="Cart" title="Shopping bag" onclick="openCart()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><span class="cartcount" id="cartCount">0</span></button>
+   <button class="iconbtn menuBtn" aria-label="Menu" title="Browse categories" onclick="document.getElementById('categories').scrollIntoView({behavior:'smooth'})"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+<section class="hero wrap" aria-label="Featured fragrances">
+ <div class="heroSlide" id="heroSlide">
+  <div class="heroCopy"><div class="eyebrow" id="heroEyebrow">THE ART OF FRAGRANCE</div><h1 id="heroTitle">A scent that<br><em>stays with you.</em></h1><p id="heroDesc">আপনার উপস্থিতি হোক স্মরণীয়। আপনার ব্যক্তিত্বের সঙ্গে মানানসই সিগনেচার সুগন্ধি খুঁজে নিন ORYN-এর সঙ্গে।</p><div class="heroBtns"><a href="#collection" class="btn btn-dark" id="heroCta">Shop Collection ↗</a><a href="#story" class="btn btn-outline">Discover ORYN</a></div></div>
+  <div class="heroVisual"><img id="heroImage" src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1100&q=85" alt="Elegant perfume bottle on a warm neutral background"><div class="heroBadge">YOUR<br>SIGNATURE<br>AWAITS</div></div>
+ </div><div class="heroDots" id="heroDots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+</section>
+<div class="wrap trustbar">
+ <div class="trust"><span class="trustIcon">✧</span><span><b>Premium Fragrance</b>বাছাই করা সুগন্ধি</span></div>
+ <div class="trust"><span class="trustIcon">♧</span><span><b>Secure Checkout</b>নিরাপদ পেমেন্ট</span></div>
+ <div class="trust"><span class="trustIcon">⌁</span><span><b>Nationwide Delivery</b>সারা বাংলাদেশে</span></div>
+ <div class="trust"><span class="trustIcon">♡</span><span><b>Made for You</b>আপনার সিগনেচার</span></div>
+</div>
+<section class="wrap section" id="offers">
+ <div class="offerband"><div class="offergrid"><div class="offerart wave"><div class="bottle">VAMPIRE<br>BLOOD</div></div><div class="offerCopy"><div class="kicker">THE SPOTLIGHT · LIMITED OFFER</div><h2>Meet your<br><em style="color:var(--wine)">dark side.</em></h2><p>Bold, deep & captivating. দিনের confidence থেকে রাতের unforgettable impression—এক scent-এই দুটো mood.</p><div class="priceLine"><span class="price">৳ ২৯৯ থেকে</span><span class="oldprice">৳ ৩৯৯</span><span class="sale">SAVE 25%</span></div><a class="btn btn-dark" href="#collection" onclick="setFilter('Men')">Discover Vampire Blood ↗</a></div></div></div>
+</section>
+<section class="wrap section" id="quickbuy">
+ <div class="directBuySection">
+  <div class="sectionHead"><div><div class="kicker">QUICK & EASY</div><h2>সরাসরি কিনুন</h2><p>ব্যাগে যোগ না করেই আপনার পছন্দের সাইজ বেছে নিয়ে সরাসরি অর্ডার করুন।</p></div><span class="textLink">Direct purchase</span></div>
+  <div class="quickBuyGrid" id="quickBuyGrid"><article class="quickBuyCard" data-quick-product="1">
+ <div class="quickBuyArt"><span class="quickBuyTag">BESTSELLER</span><div class="productBottle black" data-label="VAMPIRE BLOOD"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">MEN · SIGNATURE COLLECTION</div><h3>Vampire Blood</h3><div class="bnName">ভ্যাম্পায়ার ব্লাড</div><div class="quickBuyType">Bold · Woody · Amber</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(1,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(1,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(1,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(1,-1)">−</button><b id="quickQty1">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(1,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice1">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(1,quickSizes[1]||10,quickQty[1]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="2">
+ <div class="quickBuyArt"><span class="quickBuyTag">FRESH PICK</span><div class="productBottle blue" data-label="HAWAS ICE"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">MEN · SIGNATURE COLLECTION</div><h3>Hawas Ice</h3><div class="bnName">হাওয়াস আইস</div><div class="quickBuyType">Fresh · Aquatic</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(2,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(2,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(2,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(2,-1)">−</button><b id="quickQty2">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(2,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice2">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(2,quickSizes[2]||10,quickQty[2]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="3">
+ <div class="quickBuyArt"><span class="quickBuyTag">LOVED</span><div class="productBottle pink" data-label="YARA"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">WOMEN · SIGNATURE COLLECTION</div><h3>Yara</h3><div class="bnName">ইয়ারা</div><div class="quickBuyType">Soft · Floral · Sweet</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(3,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(3,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(3,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(3,-1)">−</button><b id="quickQty3">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(3,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice3">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(3,quickSizes[3]||10,quickQty[3]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="4">
+ <div class="quickBuyArt"><span class="quickBuyTag">TRENDING</span><div class="productBottle clear" data-label="KHAMRAH"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">UNISEX · SIGNATURE COLLECTION</div><h3>Khamrah</h3><div class="bnName">খামরাহ</div><div class="quickBuyType">Warm · Spicy · Gourmand</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳349</span><span><b>15ml</b> ৳449</span><span><b>30ml</b> ৳649</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(4,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(4,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(4,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(4,-1)">−</button><b id="quickQty4">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(4,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice4">৳ 349</div></div><button class="quickBuyButton" onclick="buyNow(4,quickSizes[4]||10,quickQty[4]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="5">
+ <div class="quickBuyArt"><span class="quickBuyTag">CUSTOMER FAVOURITE</span><div class="productBottle black" data-label="HAWAS BLACK"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">MEN · SIGNATURE COLLECTION</div><h3>Hawas Black</h3><div class="bnName">হাওয়াস ব্ল্যাক</div><div class="quickBuyType">Woody · Aromatic</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(5,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(5,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(5,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(5,-1)">−</button><b id="quickQty5">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(5,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice5">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(5,quickSizes[5]||10,quickQty[5]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="6">
+ <div class="quickBuyArt"><span class="quickBuyTag">SWEET PICK</span><div class="productBottle rose" data-label="YARA CANDY"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">WOMEN · SIGNATURE COLLECTION</div><h3>Yara Candy</h3><div class="bnName">ইয়ারা ক্যান্ডি</div><div class="quickBuyType">Sweet · Fruity</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(6,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(6,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(6,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(6,-1)">−</button><b id="quickQty6">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(6,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice6">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(6,quickSizes[6]||10,quickQty[6]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="7">
+ <div class="quickBuyArt"><span class="quickBuyTag">SIGNATURE SCENT</span><div class="productBottle black" data-label="ARABIAN TONKA"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">UNISEX · SIGNATURE COLLECTION</div><h3>Arabian Tonka</h3><div class="bnName">অ্যারাবিয়ান টঙ্কা</div><div class="quickBuyType">Amber · Oud · Sweet</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳349</span><span><b>15ml</b> ৳449</span><span><b>30ml</b> ৳649</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(7,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(7,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(7,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(7,-1)">−</button><b id="quickQty7">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(7,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice7">৳ 349</div></div><button class="quickBuyButton" onclick="buyNow(7,quickSizes[7]||10,quickQty[7]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="8">
+ <div class="quickBuyArt"><span class="quickBuyTag">POPULAR CHOICE</span><div class="productBottle clear" data-label="MAFIA OUDH"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">MEN · SIGNATURE COLLECTION</div><h3>Mafia Oudh</h3><div class="bnName">মাফিয়া উধ</div><div class="quickBuyType">Oud · Smoky · Rich</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(8,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(8,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(8,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(8,-1)">−</button><b id="quickQty8">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(8,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice8">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(8,quickSizes[8]||10,quickQty[8]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="15">
+ <div class="quickBuyArt"><span class="quickBuyTag">CUSTOMER FAVOURITE</span><div class="productBottle blue" data-label="HAWAS REGULAR"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">MEN · SIGNATURE COLLECTION</div><h3>Hawas Regular</h3><div class="bnName">হাওয়াস রেগুলার</div><div class="quickBuyType">Fresh · Aromatic</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳299</span><span><b>15ml</b> ৳399</span><span><b>30ml</b> ৳599</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(15,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(15,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(15,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(15,-1)">−</button><b id="quickQty15">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(15,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice15">৳ 299</div></div><button class="quickBuyButton" onclick="buyNow(15,quickSizes[15]||10,quickQty[15]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="18">
+ <div class="quickBuyArt"><span class="quickBuyTag">FRESH PICK</span><div class="productBottle clear" data-label="KHAMRAH QAHWAH"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">UNISEX · SIGNATURE COLLECTION</div><h3>Khamrah Qahwah</h3><div class="bnName">খামরাহ কাহওয়া</div><div class="quickBuyType">Coffee · Warm spice</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳349</span><span><b>15ml</b> ৳449</span><span><b>30ml</b> ৳649</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(18,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(18,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(18,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(18,-1)">−</button><b id="quickQty18">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(18,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice18">৳ 349</div></div><button class="quickBuyButton" onclick="buyNow(18,quickSizes[18]||10,quickQty[18]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="22">
+ <div class="quickBuyArt"><span class="quickBuyTag">SIGNATURE SCENT</span><div class="productBottle black" data-label="GOOD GIRL"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">WOMEN · SIGNATURE COLLECTION</div><h3>Good Girl</h3><div class="bnName">গুড গার্ল</div><div class="quickBuyType">Sweet · Floral</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳329</span><span><b>15ml</b> ৳429</span><span><b>30ml</b> ৳629</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(22,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(22,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(22,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(22,-1)">−</button><b id="quickQty22">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(22,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice22">৳ 329</div></div><button class="quickBuyButton" onclick="buyNow(22,quickSizes[22]||10,quickQty[22]||1)">এখনই কিনুন ↗</button></div>
+ </div></article><article class="quickBuyCard" data-quick-product="24">
+ <div class="quickBuyArt"><span class="quickBuyTag">POPULAR CHOICE</span><div class="productBottle blue" data-label="CHANEL BLUE"></div><span class="quickBuyMl">ORYN · EAU DE PARFUM</span></div>
+ <div class="quickBuyCopy"><div class="kicker">MEN · SIGNATURE COLLECTION</div><h3>Chanel Blue</h3><div class="bnName">শ্যানেল ব্লু</div><div class="quickBuyType">Citrus · Woody</div>
+ <div class="quickPriceTable"><span><b>10ml</b> ৳329</span><span><b>15ml</b> ৳429</span><span><b>30ml</b> ৳629</span></div>
+ <div class="quickBuyControls"><div class="quickSizeRow"><button class="quickSize active" onclick="chooseQuickSize(24,10)">10 ml</button><button class="quickSize " onclick="chooseQuickSize(24,15)">15 ml</button><button class="quickSize " onclick="chooseQuickSize(24,30)">30 ml</button></div>
+ <div class="quickQty"><span>পরিমাণ</span><button aria-label="Decrease quantity" onclick="changeQuickQty(24,-1)">−</button><b id="quickQty24">1</b><button aria-label="Increase quantity" onclick="changeQuickQty(24,1)">+</button></div></div>
+ <div class="quickBuyBottom"><div><small>মোট মূল্য</small><div class="quickBuyPrice" id="quickPrice24">৳ 329</div></div><button class="quickBuyButton" onclick="buyNow(24,quickSizes[24]||10,quickQty[24]||1)">এখনই কিনুন ↗</button></div>
+ </div></article></div>
+ </div>
+</section>
+<section class="wrap section" id="categories">
+ <div class="sectionHead"><div><div class="kicker">FIND YOUR FRAGRANCE</div><h2>ক্যাটাগরি অনুযায়ী খুঁজুন</h2><p>আপনার mood, আপনার style—খুঁজে নিন আপনার পছন্দের ঘ্রাণ।</p></div></div>
+ <div class="categoryGrid">
+  <button class="category" onclick="setFilter('Men')"><div class="categoryIcon">♜</div><h3>Men's Perfume</h3><p>পুরুষদের সুগন্ধি</p></button>
+  <button class="category" onclick="setFilter('Women')"><div class="categoryIcon">✿</div><h3>Women's Perfume</h3><p>মহিলাদের সুগন্ধি</p></button>
+  <button class="category" onclick="setFilter('Unisex')"><div class="categoryIcon">☯</div><h3>Unisex</h3><p>সবার জন্য</p></button>
+  <button class="category" onclick="setFilter('Oud')"><div class="categoryIcon">❋</div><h3>Attar & Oud</h3><p>ঐতিহ্যবাহী ঘ্রাণ</p></button>
+  <button class="category" onclick="setFilter('Travel')"><div class="categoryIcon">⌁</div><h3>Travel Spray</h3><p>যাত্রাপথের সঙ্গী</p></button>
+ </div>
+</section>
+<section class="wrap section" id="collection">
+ <div class="sectionHead"><div><div class="kicker">THE ORYN EDIT</div><h2>Explore the collection</h2><p>আপনার প্রতিদিনকে বিশেষ করে তুলুন একটি অসাধারণ ঘ্রাণে।</p></div><a href="#collection" class="textLink" onclick="showAll=true;renderProducts();return false">See all fragrances ↗</a></div>
+ <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:18px">
+  <div class="filters" id="filters"><button class="filter active" data-filter="All">সবগুলো</button><button class="filter" data-filter="Men">Men</button><button class="filter" data-filter="Women">Women</button><button class="filter" data-filter="Unisex">Unisex</button><button class="filter" data-filter="Oud">Attar & Oud</button><button class="filter" data-filter="Travel">Travel size</button></div>
+  <div class="collectionTools">
+   <select id="sortProducts" aria-label="Sort fragrances">
+    <option value="featured">Featured</option>
+    <option value="price-low">Price: Low to High</option>
+    <option value="price-high">Price: High to Low</option>
+    <option value="name">Name: A to Z</option>
+   </select>
+   <input id="searchInput" aria-label="Search fragrances" placeholder="সুগন্ধি খুঁজুন..." style="border:1px solid var(--line);background:#fff;border-radius:99px;padding:11px 15px;font-size:11px;outline:none;width:190px;max-width:100%">
+  </div>
+ </div>
+ <div class="productGrid" id="productGrid"></div><div class="loadMore"><button class="btn btn-outline" id="seeMoreBtn" onclick="showAll=!showAll;renderProducts()">আরও দেখুন ↓</button></div>
+</section>
+<section class="wrap section" id="recentlyViewedSection" hidden><div class="sectionHead"><div><div class="kicker">YOUR FRAGRANCE JOURNEY</div><h2>Recently viewed</h2><p>আপনি সম্প্রতি যে সুগন্ধিগুলো দেখেছেন।</p></div></div><div class="productGrid" id="recentlyViewedGrid"></div></section>
+<section class="wrap section" id="story"><div class="story"><div><div class="kicker" style="color:#c5a477">OUR PHILOSOPHY</div><h2>Not just a fragrance.<br><em>Your signature.</em></h2><p>ORYN বিশ্বাস করে, প্রতিটি মানুষের নিজস্ব একটি গল্প আছে—আর সুগন্ধি সেই গল্পের নীরব স্বাক্ষর। আপনার মুহূর্ত, আপনার স্মৃতি, আপনার পরিচয়কে আরও বিশেষ করে তুলতে বেছে নিন আপনার পছন্দের ঘ্রাণ।</p><a href="#collection" class="btn" style="background:#f4e8d7;color:#211b17;margin-top:10px">Find your scent ↗</a></div><div class="storyArt"><div class="bottle">O R Y N<br><small style="font:8px 'DM Sans';letter-spacing:.2em">EAU DE PARFUM</small></div></div></div></section>
+<section class="wrap section" id="reviews"><div class="sectionHead center"><div class="kicker">KIND WORDS</div><h2>সুগন্ধির গল্প, আপনাদের মুখে</h2><p>ORYN community থেকে কিছু ভালোবাসা।</p></div><div class="reviewGrid"><article class="review"><div class="stars">★★★★★</div><p>“ঘ্রাণটা বেশ premium এবং অনেক সুন্দর। প্যাকেজিংও খুব সুন্দর ছিল। আবার অর্ডার করব!”</p><b>তানভীর আহমেদ</b><div style="font-size:10px;color:var(--muted);margin-top:4px">Verified customer · ঢাকা</div></article><article class="review"><div class="stars">★★★★★</div><p>“Yara Candy-র sweet fragrance আমার খুব পছন্দ হয়েছে। ছোট সাইজটা ব্যাগে রাখাও সহজ।”</p><b>নুসরাত জাহান</b><div style="font-size:10px;color:var(--muted);margin-top:4px">Verified customer · চট্টগ্রাম</div></article><article class="review"><div class="stars">★★★★★</div><p>“Gift হিসেবে নিয়েছিলাম। সুন্দর presentation আর order process-টাও সহজ ছিল।”</p><b>রাফি ইসলাম</b><div style="font-size:10px;color:var(--muted);margin-top:4px">Verified customer · সিলেট</div></article></div></section>
+<section class="wrap section" id="faq"><div class="sectionHead center"><div class="kicker">NEED A LITTLE HELP?</div><h2>Frequently asked questions</h2><p>অর্ডার, ডেলিভারি ও পেমেন্ট সম্পর্কে সাধারণ কিছু প্রশ্নের উত্তর।</p></div><div class="faqList">
+<details class="faqItem"><summary>বাংলাদেশের সব জায়গায় কি ডেলিভারি হয়?</summary><p>হ্যাঁ, checkout-এ আপনার delivery area অনুযায়ী charge দেখানো হবে।</p></details>
+<details class="faqItem"><summary>কোন কোন পেমেন্ট পদ্ধতি আছে?</summary><p>bKash, Nagad, Card / Online Banking এবং Cash on Delivery option রয়েছে। Online payment চালু করতে merchant gateway সংযোগ প্রয়োজন।</p></details>
+<details class="faqItem"><summary>কীভাবে perfume-এর size বেছে নেব?</summary><p>প্রতিটি product card বা product details থেকে 10ml, 15ml অথবা 30ml size নির্বাচন করতে পারবেন।</p></details>
+<details class="faqItem"><summary>অর্ডার দেওয়ার পর কীভাবে confirmation পাব?</summary><p>এই version-এ demo order reference দেখানো হয়। Live confirmation-এর জন্য server, SMS বা email service যুক্ত করতে হবে।</p></details>
+</div></section>
+<section class="wrap"><div class="newsletter"><div><h3>A little note from ORYN.</h3><p>নতুন collection, exclusive offers আর fragrance tips পেতে যুক্ত থাকুন।</p></div><form class="subscribe" id="newsletterForm"><input type="email" placeholder="আপনার ইমেইল লিখুন" required><button class="btn btn-dark">Subscribe ↗</button></form></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footerGrid">
+ <div><a href="#" class="brand"><span class="brandmark">O.</span><span><span class="brandname">ORYN</span><small style="color:#b8a594">SCENT YOUR SIGNATURE</small></span></a><p style="max-width:250px;margin-top:18px">আপনার প্রতিটি মুহূর্তের জন্য একটি স্বতন্ত্র ঘ্রাণ। Find the scent that feels like you.</p><div class="socials"><a class="social" href="https://facebook.com/" aria-label="Facebook">f</a><a class="social" href="https://instagram.com/" aria-label="Instagram">◎</a><a class="social" href="https://tiktok.com/" aria-label="TikTok">♪</a><a class="social" href="https://wa.me/" aria-label="WhatsApp">◉</a></div></div>
+ <div><h4>EXPLORE</h4><div class="footerLinks"><a href="#collection">Shop all</a><a href="#categories">Categories</a><a href="#offers">Offers & discounts</a><a href="#story">Our story</a></div></div>
+ <div><h4>HELP & SUPPORT</h4><div class="footerLinks"><a href="#" onclick="toast('ডেলিভারি তথ্য: অর্ডার কনফার্ম করার সময় জানানো হবে।');return false">Delivery information</a><a href="#" onclick="toast('রিটার্ন নীতিমালা যুক্ত করতে আপনার business policy দিন।');return false">Return policy</a><a href="#" onclick="toast('যোগাযোগ: আপনার business phone/email এখানে যুক্ত করুন।');return false">Contact us</a><a href="#" onclick="openAccount();return false">My account</a></div></div>
+ <div><h4>WE ACCEPT</h4><p>bKash · Nagad · Rocket<br>Visa · Mastercard · Online Banking<br>Cash on Delivery</p><p style="font-size:10px;color:#9f9082">পেমেন্ট ও অর্ডার কনফার্মেশন চালু করতে merchant gateway/backend সংযোগ প্রয়োজন।</p></div>
+ </div><div class="copyright"><span>© 2026 ORYN. All rights reserved.</span><span>Thoughtfully scented in Bangladesh ✦</span></div></div></footer>
+<nav class="mobileNav"><a href="#"><span>⌂</span>Home</a><a href="#collection"><span>⌕</span>Shop</a><button onclick="openCart()"><span>▱</span>Cart (<b id="mobileCartCount">0</b>)</button><button onclick="openAccount()"><span>♙</span>Account</button></nav>
+<button class="scrollTop" id="scrollTop" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart"><div class="drawerHead"><h3>Your bag <span style="font:12px 'DM Sans';color:var(--muted)" id="cartSubtitle">(0 items)</span></h3><button class="closeBtn" onclick="closeCart()">×</button></div><div class="cartItems" id="cartItems"></div><div class="cartFoot"><div class="totalLine"><span>Subtotal</span><span id="cartTotal">৳ ০</span></div><div style="font-size:10px;color:var(--muted);margin-bottom:14px">Delivery charge checkout-এ হিসাব করা হবে।</div><button class="btn btn-dark full" onclick="startCheckout()">Proceed to checkout ↗</button></div></aside>
+<div class="modalWrap" id="detailModal" onclick="if(event.target===this)closeDetail()"><div class="modal"><button class="closeBtn modalClose" onclick="closeDetail()">×</button><div id="detailContent"></div></div></div>
+<div class="modalWrap" id="accountModal" onclick="if(event.target===this)closeAccount()"><div class="modal" style="max-width:430px"><button class="closeBtn modalClose" onclick="closeAccount()">×</button><div class="kicker">WELCOME TO ORYN</div><h2 style="font:32px 'Playfair Display';margin:8px 0">Your account</h2><p style="font-size:12px;color:var(--muted)">আপনার অর্ডার ও পছন্দের সুগন্ধি এক জায়গায় রাখুন।</p><div class="accountTabs"><button class="accountTab active" onclick="switchAccount('login',this)">Login</button><button class="accountTab" onclick="switchAccount('signup',this)">Create account</button></div><form class="formGrid" id="accountForm"><label id="accountNameWrap" style="display:none">আপনার নাম<input name="name" placeholder="পূর্ণ নাম"></label><label>ইমেইল বা মোবাইল নম্বর<input name="contact" required placeholder="01XXXXXXXXX / email"></label><label>পাসওয়ার্ড<input name="password" type="password" required placeholder="পাসওয়ার্ড লিখুন"></label><button class="btn btn-dark full" style="margin-top:8px">Continue ↗</button></form><button type="button" class="historyButton" onclick="closeAccount();openOrderHistory()">আমার অর্ডার হিস্ট্রি দেখুন ↗</button><div class="notice">Demo account form: এই template-এ credentials সার্ভারে পাঠানো বা সংরক্ষণ করা হয় না। Live login-এর জন্য secure authentication backend লাগবে।</div></div></div>
+<div class="modalWrap" id="checkoutModal" onclick="if(event.target===this)closeCheckout()"><div class="modal" style="max-width:590px"><button class="closeBtn modalClose" onclick="closeCheckout()">×</button><div class="kicker">SECURE CHECKOUT</div><h2 style="font:32px 'Playfair Display';margin:8px 0">অর্ডার সম্পন্ন করুন</h2><p style="font-size:12px;color:var(--muted);margin-bottom:20px">আপনার ডেলিভারি তথ্য দিন এবং পছন্দের পেমেন্ট পদ্ধতি বেছে নিন।</p><p class="checkoutMode" id="checkoutMode">Cart checkout · আপনার ব্যাগের সব পণ্য অর্ডার হচ্ছে।</p><form class="formGrid" id="checkoutForm">
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><label>আপনার নাম<input name="customerName" required placeholder="পূর্ণ নাম"></label><label>মোবাইল নম্বর<input name="phone" required type="tel" pattern="[0-9+ -]{8,16}" placeholder="01XXXXXXXXX"></label></div>
+ <label>সম্পূর্ণ ঠিকানা<input name="address" required placeholder="বাসা, রোড, এলাকা, জেলা"></label>
+ <label>ডেলিভারি এলাকা<select name="delivery" id="deliverySelect"><option value="inside">ঢাকার ভিতরে — ৳ ৭০</option><option value="outside">ঢাকার বাইরে — ৳ ১২০</option></select></label>
+ <label class="giftOption"><input type="checkbox" id="giftWrap" name="giftWrap" style="width:auto"> Gift wrapping + ৳ ৫০ — উপহার হিসেবে পাঠান</label>
+ <div><label>পেমেন্ট পদ্ধতি</label><div class="paymentMethods"><button type="button" class="payChoice active" data-pay="bKash"><span class="payIcon">bK</span>bKash</button><button type="button" class="payChoice" data-pay="Nagad"><span class="payIcon nagad">N</span>Nagad</button><button type="button" class="payChoice" data-pay="Card / Online Banking"><span class="payIcon card">৳</span>Card / Online Banking</button><button type="button" class="payChoice" data-pay="Cash on Delivery"><span class="payIcon cod">৳</span>Cash on Delivery</button></div></div>
+ <div id="paymentInstruction" class="notice">Demo mode: এখানে সরাসরি টাকা কাটা হবে না। Online payment চালু করতে approved merchant gateway যুক্ত করতে হবে। অর্ডার request সাবমিট করলে পরের স্ক্রিনে রেফারেন্স দেখাবে।</div>
+ <div class="totalLine"><span>মোট (ডেলিভারিসহ)</span><span id="checkoutTotal">৳ ০</span></div>
+ <div id="checkoutFeedback" role="status" aria-live="polite"></div>
+ <button class="btn btn-dark full" id="checkoutSubmit" type="submit">Submit order request ↗</button>
+ </form><div class="notice">গুরুত্বপূর্ণ: এই demo কোনো টাকা গ্রহণ বা payment confirm করে না। বাস্তব payment confirmation এবং confirmation code পাঠাতে verified merchant gateway + server-side webhook + SMS/Email service যুক্ত করতে হবে।</div></div></div>
+<div class="modalWrap" id="successModal" onclick="if(event.target===this)closeSuccess()"><div class="modal" style="max-width:500px;text-align:center"><div style="font-size:42px;color:var(--olive)">✧</div><div class="kicker">ORDER REQUEST RECEIVED</div><h2 style="font:34px 'Playfair Display';margin:10px 0">ধন্যবাদ!</h2><p id="successText" style="font-size:13px;line-height:1.9;color:var(--muted)"></p><div class="notice" id="orderCodeBox"></div><p style="font-size:11px;color:var(--muted)">এটি demo order reference, payment confirmation নয়। বাস্তব bKash/Nagad/card payment এবং অর্ডার কনফার্মেশন পাঠাতে backend/payment gateway সংযোগ করতে হবে।</p><button class="btn btn-dark full" onclick="closeSuccess()">Continue shopping</button></div></div>
+<div class="modalWrap" id="wishlistModal" onclick="if(event.target===this)closeWishlist()"><div class="modal" style="max-width:700px"><button class="closeBtn modalClose" onclick="closeWishlist()">×</button><div class="kicker">SAVED FOR LATER</div><h2 style="font:32px 'Playfair Display';margin:8px 0">My wishlist</h2><p style="font-size:12px;color:var(--muted)">আপনার পছন্দের সুগন্ধিগুলো এখানে সংরক্ষিত থাকবে।</p><div class="productGrid wishlistGrid" id="wishlistGrid"></div></div></div>
+
+<button class="scentFinderFab" onclick="openScentFinder()">✧ Find your signature scent</button>
+<div class="modalWrap" id="scentFinderModal" onclick="if(event.target===this)closeScentFinder()">
+ <div class="modal" style="max-width:560px">
+  <button class="closeBtn modalClose" onclick="closeScentFinder()">×</button>
+  <div class="kicker">ORYN SCENT MATCH</div><h2 style="font:32px 'Playfair Display';margin:8px 0">Find your signature scent</h2>
+  <p style="font-size:12px;color:var(--muted)">আপনার পছন্দ ও মুড অনুযায়ী সুগন্ধি বেছে নিন।</p>
+  <div style="font-size:12px;font-weight:700;margin-top:20px">১. কোন ধরনের ঘ্রাণ আপনার ভালো লাগে?</div>
+  <div class="quizChoices" id="scentMoodChoices">
+   <button class="quizChoice" data-mood="fresh" onclick="chooseQuiz(this,'mood')">❄️ Fresh & Aquatic</button>
+   <button class="quizChoice" data-mood="sweet" onclick="chooseQuiz(this,'mood')">🍓 Sweet & Soft</button>
+   <button class="quizChoice" data-mood="woody" onclick="chooseQuiz(this,'mood')">🌲 Woody & Bold</button>
+   <button class="quizChoice" data-mood="warm" onclick="chooseQuiz(this,'mood')">✨ Warm & Spicy</button>
+  </div>
+  <div style="font-size:12px;font-weight:700;margin-top:16px">২. কখন ব্যবহার করবেন?</div>
+  <div class="quizChoices" id="scentOccasionChoices">
+   <button class="quizChoice" data-occasion="daily" onclick="chooseQuiz(this,'occasion')">☀️ Everyday</button>
+   <button class="quizChoice" data-occasion="evening" onclick="chooseQuiz(this,'occasion')">🌙 Evening / Special</button>
+  </div>
+  <button class="btn btn-dark full" onclick="getScentMatch()">Show my scent match ↗</button>
+  <div class="quizResult" id="scentQuizResult" aria-live="polite"></div>
+ </div>
+</div>
+<div class="modalWrap" id="orderHistoryModal" onclick="if(event.target===this)closeOrderHistory()">
+ <div class="modal" style="max-width:590px"><button class="closeBtn modalClose" onclick="closeOrderHistory()">×</button>
+  <div class="kicker">YOUR ORYN JOURNEY</div><h2 style="font:32px 'Playfair Display';margin:8px 0">Order history</h2>
+  <p style="font-size:12px;color:var(--muted)">এই ডিভাইসে সংরক্ষিত demo order reference-গুলো এখানে দেখাবে।</p>
+  <div class="orderHistoryList" id="orderHistoryList"></div>
+ </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="readingProgress" id="readingProgress"></div>
+<script src="script.js"></script>
+</body></html>
